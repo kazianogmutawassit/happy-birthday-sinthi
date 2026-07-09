@@ -15,27 +15,26 @@ font-family:Arial, Helvetica, sans-serif;
 }
 
 body{
-
-height:100vh;
-overflow:auto;
-background:linear-gradient(135deg,#ffd6e8,#dff7ff);
-display:flex;
-justify-content:center;
-align-items:center;
-
+    min-height:100vh;
+    overflow-y:auto;
+    overflow-x:visible;
+    background:linear-gradient(135deg,#ffd6e8,#dff7ff);
+    display:flex;
+    justify-content:center;
+    align-items:flex-start;
+    padding:20px 0;
 }
 
 .container{
-
-width:90%;
-max-width:700px;
-background:white;
-padding:40px;
-border-radius:25px;
-box-shadow:0 20px 50px rgba(0,0,0,.15);
-text-align:center;
-position:relative;
-
+    width:90%;
+    max-width:700px;
+    min-height:fit-content;
+    margin:20px auto;
+    padding:40px;
+    background:white;
+    border-radius:25px;
+    box-shadow:0 20px 50px rgba(0,0,0,.15);
+    text-align:center;
 }
 
 h1{
@@ -120,12 +119,9 @@ transform:scale(1);
 }
 
 .message{
-
-font-size:30px;
-color:#ff2d7a;
-margin:25px;
-line-height:1.5;
-
+    font-size:clamp(20px,5vw,30px);
+    line-height:1.6;
+    word-wrap:break-word;
 }
 
 .stickman{
@@ -354,6 +350,37 @@ to{
 transform:scale(1.2);
 
 }
+
+}
+    @media (max-width:768px){
+
+    h1{
+        font-size:28px;
+    }
+
+    .question{
+        font-size:24px;
+    }
+
+    .message{
+        font-size:22px;
+        padding:0 10px;
+    }
+
+    .stickman{
+        transform:scale(.8);
+        margin-top:20px;
+    }
+
+    .cake{
+        transform:scale(.8);
+        margin-top:20px;
+    }
+
+    button{
+        font-size:18px;
+        padding:12px 25px;
+    }
 
 }
 </style>
