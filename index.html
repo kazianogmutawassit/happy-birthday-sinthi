@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Sinthi ❤️</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+
+height:100vh;
+overflow:hidden;
+background:linear-gradient(135deg,#ffd6e8,#dff7ff);
+display:flex;
+justify-content:center;
+align-items:center;
+
+}
+
+.container{
+
+width:90%;
+max-width:700px;
+background:white;
+padding:40px;
+border-radius:25px;
+box-shadow:0 20px 50px rgba(0,0,0,.15);
+text-align:center;
+position:relative;
+
+}
+
+h1{
+
+font-size:35px;
+color:#ff4f8b;
+margin-bottom:30px;
+
+}
+
+.question{
+
+font-size:30px;
+margin-bottom:35px;
+color:#333;
+font-weight:bold;
+
+}
+
+.buttons{
+
+position:relative;
+height:120px;
+
+}
+
+button{
+
+padding:15px 40px;
+font-size:22px;
+border:none;
+border-radius:50px;
+cursor:pointer;
+transition:.25s;
+
+}
+
+#yes{
+
+background:#4CAF50;
+color:white;
+margin-right:20px;
+
+}
+
+#no{
+
+background:#ff4d4d;
+color:white;
+position:absolute;
+}
+
+#celebrate{
+
+display:none;
+padding:18px 45px;
+font-size:24px;
+background:#ff4f8b;
+color:white;
+
+}
+
+#final{
+
+display:none;
+animation:fade 1s;
+
+}
+
+@keyframes fade{
+
+from{
+opacity:0;
+transform:scale(.7);
+}
+
+to{
+opacity:1;
+transform:scale(1);
+}
+
+}
+
+.message{
+
+font-size:30px;
+color:#ff2d7a;
+margin:25px;
+line-height:1.5;
+
+}
+
+.stickman{
+
+position:relative;
+width:250px;
+height:330px;
+margin:auto;
+}
+
+.head{
+
+width:90px;
+height:90px;
+border-radius:50%;
+overflow:hidden;
+position:absolute;
+left:80px;
+top:0;
+border:4px solid black;
+background:white;
+
+}
+
+.head img{
+
+width:100%;
+height:100%;
+object-fit:cover;
+
+}
+
+.body{
+
+position:absolute;
+left:123px;
+top:90px;
+width:5px;
+height:110px;
+background:black;
+
+}
+
+.arm1,.arm2{
+
+position:absolute;
+width:70px;
+height:4px;
+background:black;
+top:125px;
+
+}
+
+.arm1{
+
+left:60px;
+transform:rotate(25deg);
+
+}
+
+.arm2{
+
+left:125px;
+transform:rotate(-25deg);
+
+}
+
+.leg1,.leg2{
+
+position:absolute;
+width:80px;
+height:4px;
+background:black;
+top:225px;
+
+}
+
+.leg1{
+
+left:60px;
+transform:rotate(35deg);
+
+}
+
+.leg2{
+
+left:120px;
+transform:rotate(-35deg);
+
+}
+
+.balloon{
+
+position:absolute;
+bottom:-120px;
+border-radius:50%;
+animation:float 8s linear forwards;
+}
+
+@keyframes float{
+
+0%{
+
+transform:translateY(0);
+
+}
+
+100%{
+
+transform:translateY(-130vh);
+
+}
+
+}
+.cake{
+
+position:relative;
+width:220px;
+height:220px;
+margin:auto;
+
+}
+
+.plate{
+
+position:absolute;
+bottom:0;
+width:220px;
+height:18px;
+background:#ddd;
+border-radius:50px;
+
+}
+
+.layer{
+
+position:absolute;
+left:30px;
+width:160px;
+border-radius:10px;
+
+}
+
+.bottom{
+
+height:70px;
+bottom:18px;
+background:#ff9ec4;
+
+}
+
+.middle{
+
+height:55px;
+bottom:88px;
+left:45px;
+width:130px;
+background:#ffc46b;
+
+}
+
+.top{
+
+height:40px;
+bottom:143px;
+left:60px;
+width:100px;
+background:#fff0b5;
+
+}
+
+.icing{
+
+position:absolute;
+bottom:170px;
+left:60px;
+width:100px;
+height:15px;
+background:white;
+border-radius:50px;
+
+}
+
+.candles{
+
+position:absolute;
+bottom:185px;
+left:70px;
+display:flex;
+gap:20px;
+
+}
+
+.candle{
+
+width:10px;
+height:35px;
+background:white;
+position:relative;
+
+}
+
+.flame{
+
+position:absolute;
+width:12px;
+height:18px;
+background:orange;
+border-radius:50% 50% 50% 50%;
+left:-1px;
+top:-16px;
+animation:flicker .2s infinite alternate;
+
+}
+
+@keyframes flicker{
+
+from{
+
+transform:scale(1);
+
+}
+
+to{
+
+transform:scale(1.2);
+
+}
+
+}
+</style>
+
+</head>
+<body>
+
+<div class="container">
+
+<div id="quiz">
+
+<h1>SOME WIWIWI QUESTIONS!</h1>
+
+<div class="question" id="question"></div>
+
+<div class="buttons">
+
+<button id="yes">YES</button>
+
+<button id="no">NO</button>
+
+</div>
+
+</div>
+
+<button id="celebrate">🎉 CELEBRATE 🎉</button>
+
+<div id="final">
+
+<h1>🎂 HAPPY BIRTHDAY 🎂</h1>
+
+<div class="message">
+
+<p> hahahaha....Happy Birthdayyyyy....many many happy Returns of the day! May Allah bless you and our friendship forever(jate ami tor takay cholte pari hehehe 😆).
+A lottt of dua for you...Very soon dekha hobeeeeee.
+</p>
+</div>
+
+<div class="message">
+    hahahaha....Happy Birthdayyyyy....many many happy Returns of the day!
+    ...
+</div>
+
+<!-- Cake starts here -->
+<div class="cake">
+
+    <div class="plate"></div>
+
+    <div class="layer bottom"></div>
+
+    <div class="layer middle"></div>
+
+    <div class="layer top"></div>
+
+    <div class="icing"></div>
+
+    <div class="candles">
+
+        <div class="candle"><span class="flame"></span></div>
+        <div class="candle"><span class="flame"></span></div>
+        <div class="candle"><span class="flame"></span></div>
+
+    </div>
+
+</div>
+
+<br><br>
+
+<!-- Stickman starts here -->
+<div class="stickman">
+
+    <div class="head">
+        <img src="sinthi.png">
+    </div>
+
+    <div class="body"></div>
+
+    <div class="arm1"></div>
+
+    <div class="arm2"></div>
+
+    <div class="leg1"></div>
+
+    <div class="leg2"></div>
+
+</div>
+</div>
+
+</div>
+
+<script>
+
+const questions=[
+
+"Question-1: Is Anog a good boiiii???",
+
+"Question-2: Is Anog better than Sinthi???",
+
+"Question-3: Will you gift me a Porsche???",
+
+"Question-4: teka dibi???"
+
+];
+
+let current=0;
+
+const q=document.getElementById("question");
+const yes=document.getElementById("yes");
+const no=document.getElementById("no");
+
+q.innerHTML=questions[current];
+
+yes.onclick=()=>{
+
+current++;
+
+if(current<questions.length){
+
+q.innerHTML=questions[current];
+
+}
+
+else{
+
+document.getElementById("quiz").style.display="none";
+
+document.getElementById("celebrate").style.display="inline-block";
+
+}
+
+};
+
+function moveButton(){
+
+const x=Math.random()*450;
+
+const y=Math.random()*80;
+
+no.style.left=x+"px";
+
+no.style.top=y+"px";
+
+}
+
+no.addEventListener("mouseover",moveButton);
+
+document.addEventListener("mousemove",(e)=>{
+
+const rect=no.getBoundingClientRect();
+
+const dx=e.clientX-(rect.left+rect.width/2);
+
+const dy=e.clientY-(rect.top+rect.height/2);
+
+const distance=Math.sqrt(dx*dx+dy*dy);
+
+if(distance<120){
+
+moveButton();
+
+}
+
+});
+
+document.getElementById("celebrate").onclick = () => {
+
+    document.getElementById("celebrate").style.display = "none";
+    document.getElementById("final").style.display = "block";
+
+    // Start music
+    document.getElementById("bgMusic").play();
+
+    for(let i=0;i<120;i++){
+
+        let b=document.createElement("div");
+
+        b.className="balloon";
+
+        let size=20+Math.random()*45;
+
+        b.style.width=size+"px";
+        b.style.height=size*1.2+"px";
+
+        b.style.left=Math.random()*100+"vw";
+
+        b.style.background="hsl("+Math.random()*360+",80%,65%)";
+
+        b.style.animationDuration=(5+Math.random()*5)+"s";
+
+        document.body.appendChild(b);
+
+    }
+
+};
+
+</script>
+<audio id="bgMusic" loop>
+    <source src="birthday.mp3" type="audio/mpeg">
+</audio>
+<audio id="funny">
+    <source src="funny.mp3" type="audio/mpeg">
+</audio>
+</body>
+</html>
